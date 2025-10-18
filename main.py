@@ -84,7 +84,7 @@ if __name__ == "__main__":
     set_seed(seed_)
 
     # 路径配置
-    data_dir = "../Parsed_dataset/dblp"  # 假设的图数据路径
+    data_dir = "Parsed_dataset/dblp"  # 假设的图数据路径
     pyg_data_files = sorted([os.path.join(data_dir, f) for f in os.listdir(data_dir) if f.endswith(".pt")])
     if not pyg_data_files:
         print("错误：未找到 PyG 数据文件，请检查 data_dir 路径。")
